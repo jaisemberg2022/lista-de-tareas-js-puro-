@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./assets/styles/main.css" />
+		<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+		<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+		<title>Document</title>
+	</head>
+	<body>
+		<div class="main_container">
+			<div class="container_homework_list">
+				<h2 class="title-descriptor">Lista de tareas</h2>
+				<form onsubmit="agregarTarea(event)" class="container-inputs-form">
+					<input
+						required
+						autocomplete="off"
+						placeholder="Título"
+						class="input-homework"
+						type="text"
+						name="title"
+						id="title"
+					/>
+
+					<select required class="input-homework" name="priority" id="priority">
+						<option value="" disabled selected hidden>Prioridad</option>
+						<option value="alta">alta</option>
+						<option value="media">media</option>
+						<option value="baja">baja</option>
+					</select>
+
+					<select required class="input-homework" name="status" id="status">
+						<option value="" disabled selected hidden>Estado</option>
+						<option value="true">completada</option>
+						<option value="false">no completada</option>
+					</select>
+
+					<button class="submit-button" type="submit">
+                        <i class="material-icons">add</i>
+                    </button>
+				</form>
+                <hr>
+				<div class="container-items-homeworks">
+                    
+                </div>
+                <div class="footer-container">
+                    <button class="styledButton" onclick="resumenEstadistico()">Estadisticas</button>
+                    <div>
+                        <select  onchange="filtrarPrioridades(event)" class="input-homework" name="priority" id="priority">
+                            <option value="todas">todas</option>
+                            <option value="alta">alta</option>
+                            <option value="media">media</option>
+                            <option value="baja">baja</option>
+                        </select>
+                    </div>
+                </div>
+			</div>
+		</div>
+        <div class="overlay">
+            <div class="modal" >
+                <div class="content-modal">
+                    
+                </div>
+                <button class="styledButton" onclick="cerrarModal()">cerrar</button>
+            </div>
+        </div>
+	</body>
+	<script src="./assets/functions/main.js"></script>
+</html>

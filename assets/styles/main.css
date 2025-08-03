@@ -1,0 +1,42 @@
+@import './containerHomeworkList.css';
+@import './switchStyles.css';
+@import './modal.css';
+
+:root {
+	--bg-color: #e7e7e7;
+	--light-color: #ffff;
+	--color-shadow: #b9bdc1;
+	--primary-color: #1e62a1;
+    --warning-color:#fb8500;
+    --error-color:#d14343;
+    --success-color: #8fc93a;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	font-size: 18px;
+}
+
+body {
+	background-color: var(--bg-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Roboto', sans-serif;
+}
+
+.styledButton {
+    padding-block: .25rem;
+    padding-inline: 1em;
+    border: none;
+    border-radius: .25rem;
+    min-height: 1.666rem;
+    color: var(--light-color);
+    background-color: var(--primary-color);
+    cursor: pointer;
+}
